@@ -1,0 +1,4 @@
+.header { display: flex; align-items: center; gap: 24px; margin: 56px 0 32px; }
+.line { flex: 1; height: 1px; background: var(--border); }
+.link { padding: 6px 16px; border: 1px solid var(--border); border-radius: 6px; font-size: 14px; color: var(--muted); white-space: nowrap; }
+.link:hover { color: var(--dark); border-color: var(--dark); }

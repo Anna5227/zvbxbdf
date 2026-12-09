@@ -1,0 +1,3 @@
+.counter { display: inline-flex; align-items: center; border: 1px solid var(--border); border-radius: 6px; overflow: hidden; }
+.counter button { width: 36px; height: 36px; border: 0; background: #fff; font-size: 20px; }
+.counter span { width: 36px; text-align: center; }

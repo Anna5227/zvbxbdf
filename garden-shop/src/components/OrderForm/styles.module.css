@@ -1,0 +1,8 @@
+.form { background: var(--gray); border-radius: 12px; padding: 32px; display: flex; flex-direction: column; gap: 12px; align-self: flex-start; }
+.form h3 { font-size: 32px; margin-bottom: 8px; }
+.count { font-size: 20px; color: var(--muted); }
+.total { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 16px; }
+.total span { font-size: 20px; color: var(--muted); }
+.total strong { font-size: 40px; }
+.form input { height: 56px; border: 1px solid var(--border); border-radius: 6px; padding: 0 16px; background: #fff; }
+.form small { color: var(--red); margin-top: -6px; }

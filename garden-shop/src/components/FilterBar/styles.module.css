@@ -1,0 +1,7 @@
+.bar { display: flex; flex-wrap: wrap; gap: 32px; align-items: center; margin-bottom: 40px; font-size: 20px; font-weight: 500; }
+.group { display: flex; align-items: center; gap: 16px; }
+.group input[type='number'], .group select { height: 36px; border: 1px solid var(--border); border-radius: 6px; padding: 0 12px; font-size: 16px; background: #fff; }
+.group input[type='number'] { width: 112px; }
+.group input[type='checkbox'] { appearance: none; width: 36px; height: 36px; border: 1px solid var(--border); border-radius: 6px; cursor: pointer; display: grid; place-items: center; }
+.group input[type='checkbox']:checked { background: var(--green); border-color: var(--green); }
+.group input[type='checkbox']:checked::after { content: '✓'; color: #fff; font-size: 20px; }

@@ -1,0 +1,10 @@
+.page { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-top: 40px; align-items: start; }
+.image { width: 100%; border-radius: 12px; object-fit: cover; }
+.prices { display: flex; align-items: center; gap: 24px; margin: 32px 0; }
+.prices strong { font-size: 64px; }
+.prices s { font-size: 32px; color: var(--muted); }
+.badge { background: var(--green); color: #fff; padding: 4px 8px; border-radius: 6px; font-weight: 600; }
+.actions { display: flex; gap: 16px; margin-bottom: 40px; }
+.add { flex: 1; max-width: 316px; }
+.description { margin-top: 16px; line-height: 1.5; }
+@media (max-width: 768px) { .page { grid-template-columns: 1fr; } .prices strong { font-size: 40px; } }
